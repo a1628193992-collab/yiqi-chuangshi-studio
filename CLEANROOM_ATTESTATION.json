@@ -1,0 +1,1530 @@
+{
+  "schema_version": "1.0",
+  "project": "一起创世吧~ · AI 漫剧与影视全自动创作工作站 (Yiqi Chuangshi Studio)",
+  "release_version": "v10.0",
+  "generated_at_utc": "2026-11-29T01:55:09Z",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private_master_commit": "937e1ba0591fffcd42e0221b4bae986d8a4493fe",
+  "merkle_root_sha256": "6f006bb79e33b7cefc37b016be0e0609e304109ea6982cd3fdc201dc0c63166b",
+  "independent_architecture": {
+    "language_runtime": "Python 3.12",
+    "backend_framework": "FastAPI + Uvicorn + SQLite3 (WAL State Machine)",
+    "frontend_architecture": "Zero-Bundler Native Vanilla ES Modules + Semantic CSS Design Tokens",
+    "third_party_pip_dependencies": [
+      "fastapi>=0.115.0",
+      "uvicorn>=0.32.0",
+      "requests>=2.32.0"
+    ],
+    "subtitle_font_compliance": "Noto Sans SC / Source Han Sans SC (SIL Open Font License 1.1)"
+  },
+  "cleanroom_audit_metrics": {
+    "tracked_files_count": 249,
+    "total_text_lines": 75722,
+    "total_bytes": 6531860,
+    "source_files_with_copyright_header": "98/98",
+    "external_binary_sha256_collisions": 0,
+    "external_18char_chinese_phrase_collisions": 0,
+    "external_visual_style_name_collisions": 0
+  },
+  "verification_instructions": {
+    "purpose": "本清单记录权利人私有全量主库每一份源码与资产文件的不可逆 SHA-256 密码学摘要。外部访客无法从哈希值逆向还原核心生产代码；但在发生任何知识产权争议时，权利人可出示私有主库原文件并通过标准 SHA-256 校验，100% 证实全部代码于本公开提交时间点前已独立研发完成。",
+    "windows_powershell": "Get-FileHash -Path <filepath> -Algorithm SHA256",
+    "linux_macos": "sha256sum <filepath>"
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 129,
+      "lines": 5,
+      "sha256": "4a16a57e8bbfed6e6b116babadc5c04ce7bb2c3ff339f5ed58a6808e300601f9"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 141,
+      "lines": 0,
+      "sha256": "8f1c42a8255803a57397c9a308891d25fc94976022a5bc795ae86636e50a1c30"
+    },
+    {
+      "path": "CLEANROOM_ATTESTATION.json",
+      "bytes": 46851,
+      "lines": 1416,
+      "sha256": "45ef7a19813b7b235a6ed8b777918f38ad6677ea95f7af2bb231eb14cdf56214"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 4563,
+      "lines": 0,
+      "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1353,
+      "lines": 0,
+      "sha256": "899b38a645e78e6c90806283b73fb50b52cf2cb3493da7d6e171ec7c96df8ae1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9434,
+      "lines": 128,
+      "sha256": "c5c5cbec30b45518fcb9f5394e8ec6df37b1053f0beb1e92781fcf76ddd0ed27"
+    },
+    {
+      "path": "config.py",
+      "bytes": 10835,
+      "lines": 283,
+      "sha256": "38d61f083a83310429711e73cc164e9bdc00a546ec6f87dc2a8403c70ffbe578"
+    },
+    {
+      "path": "db.py",
+      "bytes": 70714,
+      "lines": 1821,
+      "sha256": "3ed0777899304acc1fafccbf217eacee49bb4639aa9e9522259b48c6b5fbe089"
+    },
+    {
+      "path": "db/schema.sql",
+      "bytes": 2865,
+      "lines": 76,
+      "sha256": "7bf02d71bbb3562dba1468f9989e28f966f2d6c6acd0c843fdb68d5a2055cfe4"
+    },
+    {
+      "path": "docs/DESIGN_SYSTEM.md",
+      "bytes": 20955,
+      "lines": 155,
+      "sha256": "7630cc2af946b627d85ae9c7d76adcc34465611eb19627d883a5d26e9de7969c"
+    },
+    {
+      "path": "docs/NLE_V92_PLAN.md",
+      "bytes": 12642,
+      "lines": 171,
+      "sha256": "6da7a21b9a72e0989cc0863745d369f965d3e735a6958853ee7c8a0f5e39307e"
+    },
+    {
+      "path": "docs/PARITY_ROADMAP.md",
+      "bytes": 7781,
+      "lines": 51,
+      "sha256": "2f2a12a03edef62c940269d5e629547e12f32a5d181d3ebafbbf746da743db3b"
+    },
+    {
+      "path": "docs/assets/wechat_appreciate.jpg",
+      "bytes": 76476,
+      "lines": 0,
+      "sha256": "bf2750096adb19cec8dee0182efdb53373b40dd46b83dfba60efcd6d6adf5c0f"
+    },
+    {
+      "path": "init.py",
+      "bytes": 11692,
+      "lines": 321,
+      "sha256": "d34f70934f2fa2f00f841b23261958c2f28445cb59c968cd9d03271038b235da"
+    },
+    {
+      "path": "prompts/01_分镜拆解.md",
+      "bytes": 4410,
+      "lines": 42,
+      "sha256": "be48254f95bdc53b96588427e2e3c7c1c5816072b1753cb2a2d54626736aec32"
+    },
+    {
+      "path": "prompts/02_视频提示词.md",
+      "bytes": 7966,
+      "lines": 54,
+      "sha256": "8d277c3bd4c34b8ae9f90d66c31f52229c8d323993dbb7d69a48e3efdda2efb0"
+    },
+    {
+      "path": "prompts/03_角色参考图.md",
+      "bytes": 854,
+      "lines": 13,
+      "sha256": "1899acc73c185c5ee4f15128d3394d2de34d95ee36b3118d00467b2074e5513f"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 47,
+      "lines": 3,
+      "sha256": "86bc2fe469ed24b970040499a272e24ccfcb3d23add644b35eb2c9eb8cb695af"
+    },
+    {
+      "path": "run.py",
+      "bytes": 8410,
+      "lines": 184,
+      "sha256": "428eb07bf6bbfc77b98b59c1d304925c61f5efdcfc9de8d70e8bd74961a1d3a3"
+    },
+    {
+      "path": "samples/demo.txt",
+      "bytes": 1639,
+      "lines": 11,
+      "sha256": "8d6b2d3528a4e4ba2934fac3481c122c0025bfaaa28fd4bae257de4120a9adfc"
+    },
+    {
+      "path": "skills/01_剧本改编.md",
+      "bytes": 1933,
+      "lines": 39,
+      "sha256": "e6cd536f55623b766fb449cb5dadb2ebb00cc4b19b773d7c680cba38810f286c"
+    },
+    {
+      "path": "skills/02_资产锁定.md",
+      "bytes": 2111,
+      "lines": 45,
+      "sha256": "dfd8f30f1b9aa41a3148260d7add98ea845f76c76955785ced78c00ee318abd5"
+    },
+    {
+      "path": "skills/03_分镜设计.md",
+      "bytes": 1600,
+      "lines": 34,
+      "sha256": "95ee166778986b428fafb4b99cffd83375e561221443d4949bc2c40633aba487"
+    },
+    {
+      "path": "skills/04_打戏分镜.md",
+      "bytes": 1527,
+      "lines": 37,
+      "sha256": "c4fc4dda9e311f6291967806b847f7ac9429f94a75fd3811d38d41f9d89b9b9b"
+    },
+    {
+      "path": "skills/05_投喂适配.md",
+      "bytes": 3168,
+      "lines": 44,
+      "sha256": "992c0ff275965220f87f76bfe29757285503a60b05ceffb634e8d9e00d46eb45"
+    },
+    {
+      "path": "skills/06_成片质检.md",
+      "bytes": 1794,
+      "lines": 52,
+      "sha256": "4dac7eecfe2be4893e9e42d7eb804049b726a3b0813604e75a1e730fbb1b217e"
+    },
+    {
+      "path": "skills/07_导演决策.md",
+      "bytes": 1629,
+      "lines": 38,
+      "sha256": "30a3578402240eac22d6b7b33df3a54194d53f748fca5eeb53978cab6443cf89"
+    },
+    {
+      "path": "skills/08_素材采风.md",
+      "bytes": 1434,
+      "lines": 35,
+      "sha256": "d2de1d7f2ccea994ecdd0116a68900c14b4435db1c83db90f3529a4c78b8d98b"
+    },
+    {
+      "path": "skills/09_解说叙事.md",
+      "bytes": 1045,
+      "lines": 31,
+      "sha256": "0ffab898e37a77000e9c3f1399810ca422c950963f5584d44670ec63736900da"
+    },
+    {
+      "path": "skills/10_海外剧.md",
+      "bytes": 1126,
+      "lines": 29,
+      "sha256": "3b6bfe259bfb5cc4d0a7e583083a40e25f15342597676481c140850327e12215"
+    },
+    {
+      "path": "skills/11_风格渲染.md",
+      "bytes": 1028,
+      "lines": 30,
+      "sha256": "6bb50181823482c1ea22bae3a00d4b9adfbc6e57577a14144b98d077697921ca"
+    },
+    {
+      "path": "skills/12_玄幻打戏.md",
+      "bytes": 1143,
+      "lines": 34,
+      "sha256": "62e631b08ae6d16f213f7bf679dadbce4b1f888ae3919bd6d91f2be68257ad30"
+    },
+    {
+      "path": "skills/13_真人写实打斗.md",
+      "bytes": 1274,
+      "lines": 32,
+      "sha256": "a8cb6849af413c300a860579ce1f51074f3b453fb91a6c94da03032f7282b97f"
+    },
+    {
+      "path": "skills/14_项目编排.md",
+      "bytes": 2420,
+      "lines": 34,
+      "sha256": "59e85b96468122f0dcf6a602bed8cd77ddecb7a46ad3af76b839536ceaa2b969"
+    },
+    {
+      "path": "skills/15_人物一致性.md",
+      "bytes": 1747,
+      "lines": 40,
+      "sha256": "081b45a1eaafdc35f202195227b26a1a9a5c1f2acf38464a44fb06afd208a724"
+    },
+    {
+      "path": "skills/16_配音与口型.md",
+      "bytes": 2737,
+      "lines": 33,
+      "sha256": "fff0b574184a56d1b00b21097f27a469e4bf89ae532b9190123fb38c4b0cb1aa"
+    },
+    {
+      "path": "skills/17_配乐与音效.md",
+      "bytes": 1291,
+      "lines": 38,
+      "sha256": "9f1b57cf237b5a7f602c2cc258fe8a0721b3b6230076c4a5bbd53ce976c7ff50"
+    },
+    {
+      "path": "skills/18_字幕与封装.md",
+      "bytes": 1304,
+      "lines": 42,
+      "sha256": "b7a756775d7479749e0f7dcef1484e426a983da6c0b8d149a941b4898369794d"
+    },
+    {
+      "path": "skills/19_单镜重生成.md",
+      "bytes": 1303,
+      "lines": 39,
+      "sha256": "e1fa0665441c7a48e9631e3f887fdcb65712db5c66cdb1ac4dda1238bd4dd603"
+    },
+    {
+      "path": "skills/20_导出交付.md",
+      "bytes": 1312,
+      "lines": 36,
+      "sha256": "b116217ec61def033ad6bc1bf6d3d48f8f04ea6f1022c6f1462e770d65372b3b"
+    },
+    {
+      "path": "skills/21_工作流接入.md",
+      "bytes": 1729,
+      "lines": 45,
+      "sha256": "fd5192d53a7732b920de97a67a6eacbf9de7277fa2149e732408717a749339c5"
+    },
+    {
+      "path": "skills/22_批量与队列.md",
+      "bytes": 1413,
+      "lines": 43,
+      "sha256": "7a828fe39f9c8b4f7e72bc86f34a0928c453b3eaacde8b7d78edf5f8cab6a833"
+    },
+    {
+      "path": "skills/README.md",
+      "bytes": 3080,
+      "lines": 69,
+      "sha256": "970a37ffad1be09e512b38a2e8c02b2bff5c286b08a87f61187d4c1321278a38"
+    },
+    {
+      "path": "skills/dark-epic-fantasy/SKILL.md",
+      "bytes": 1674,
+      "lines": 26,
+      "sha256": "cc570a93c835bbaecb34338e6ea7265047056251b178eb26663095b1bf223298"
+    },
+    {
+      "path": "skills/global-multilingual-drama/SKILL.md",
+      "bytes": 1306,
+      "lines": 23,
+      "sha256": "771fdd77bd578b4782a848739c92f631465e4b008982aee655f6d393156c72b6"
+    },
+    {
+      "path": "skills/global-multilingual-drama/references/multilingual_pacing.md",
+      "bytes": 511,
+      "lines": 9,
+      "sha256": "a4c244666b7c8600454ea956fd0dc76f86f6fd60b35ac93386dd47312ad49c30"
+    },
+    {
+      "path": "skills/historical-court-drama/SKILL.md",
+      "bytes": 1355,
+      "lines": 23,
+      "sha256": "fffd7edbd01c87c4c5ab878840cd9f59e60019c9c9c54b927e75644f1087b27f"
+    },
+    {
+      "path": "skills/martial-action-choreo/SKILL.md",
+      "bytes": 1485,
+      "lines": 20,
+      "sha256": "4caf42ca3fc1c9cb50c8a4be42481bad355f5ed95a87f43286565792965c8772"
+    },
+    {
+      "path": "skills/martial-action-choreo/references/power_scale_and_4beat.md",
+      "bytes": 795,
+      "lines": 10,
+      "sha256": "a0c6212c849c4879ddfc7aa0024daab173e6546cccdf216c9653327994a3cfcc"
+    },
+    {
+      "path": "skills/modern-urban-romance/SKILL.md",
+      "bytes": 1345,
+      "lines": 23,
+      "sha256": "b8e4bef9750aeed56ac2558e2a9857d4bff1c153fcd2fae0f126cc9ce3640d91"
+    },
+    {
+      "path": "skills/narrator-motion-comic/SKILL.md",
+      "bytes": 1303,
+      "lines": 20,
+      "sha256": "3927dbf3c6409d66318738ed09a6f014c0b73dc4463194b2e7085033d6285ca7"
+    },
+    {
+      "path": "skills/native-default/SKILL.md",
+      "bytes": 548,
+      "lines": 9,
+      "sha256": "6936aaa295a17a1911f1bc854791e8af4524fdb2ea621930076426a2e43fdb06"
+    },
+    {
+      "path": "skills/period-slice-of-life/SKILL.md",
+      "bytes": 1560,
+      "lines": 26,
+      "sha256": "fbf1e172a212d6fd0670c423b407a00a622bec3f5009466e74632572728076cf"
+    },
+    {
+      "path": "skills/period-slice-of-life/references/era_material_audit.md",
+      "bytes": 541,
+      "lines": 8,
+      "sha256": "f8dbcff47814a9981e57454cfedd37f2d79144d1a77581e1b0c31fc6590a9d50"
+    },
+    {
+      "path": "skills/realistic-tactical-action/SKILL.md",
+      "bytes": 1300,
+      "lines": 20,
+      "sha256": "e6ffd34b0d5e1ed9e2dfa5fb940bc6a05533bb739ad43bca0c883fcd5a2cb345"
+    },
+    {
+      "path": "skills/realistic-tactical-action/references/biomechanics_and_chase.md",
+      "bytes": 585,
+      "lines": 8,
+      "sha256": "e4da14b9c8596d7e36e2af9c5b533fdbe9beceb3b9f750265ee0ad85c4f71221"
+    },
+    {
+      "path": "skills/short-drama-hook/SKILL.md",
+      "bytes": 1491,
+      "lines": 21,
+      "sha256": "411ae55cd33de95f2bd4ce274662b3d72698c752865b180e0b2b2cf74c7bd269"
+    },
+    {
+      "path": "skills/suspense-cosmic-noir/SKILL.md",
+      "bytes": 1220,
+      "lines": 20,
+      "sha256": "5caf913b3f80185ca9731de0791ff3e9d86d40ad9c5d2f248e12a37abc8e1db3"
+    },
+    {
+      "path": "skills/suspense-noir/SKILL.md",
+      "bytes": 1024,
+      "lines": 15,
+      "sha256": "b1a7d9a7d21a000130009966d1c5e0c84d928fb74b52c7580868e73ef33d8841"
+    },
+    {
+      "path": "src/agent/__init__.py",
+      "bytes": 151,
+      "lines": 3,
+      "sha256": "46a59f8b551579d3087cc33b0e1fc3e0de38d4db5c8a84ddd8a7412955536c9e"
+    },
+    {
+      "path": "src/agent/llm_tools.py",
+      "bytes": 2580,
+      "lines": 73,
+      "sha256": "6193e2d4fb1296718b73929cf814f172ede8057797f8db6e04ccd7bf28d01a99"
+    },
+    {
+      "path": "src/agent/loop.py",
+      "bytes": 9848,
+      "lines": 245,
+      "sha256": "1d4284b020b8cf265f885eb18dcc25326f9cb99d325517d2f006b6f7e569a024"
+    },
+    {
+      "path": "src/agent/prompts.py",
+      "bytes": 2030,
+      "lines": 28,
+      "sha256": "fd48e4cc49b9b445906e03b7af0864df226dc7f0e131505291752e04f9539e09"
+    },
+    {
+      "path": "src/agent/tools.py",
+      "bytes": 26815,
+      "lines": 698,
+      "sha256": "7c0530ce77548b080a7aff157ffd77acd3fb9b00e5fcc73d8b98a28ccefd14ee"
+    },
+    {
+      "path": "src/audio/__init__.py",
+      "bytes": 226,
+      "lines": 3,
+      "sha256": "79a66e68a9163db6073220b652bab0ec3004d7c3dba77026b1eae7463af191c5"
+    },
+    {
+      "path": "src/audio/asr.py",
+      "bytes": 8048,
+      "lines": 191,
+      "sha256": "76876ff2842fc9d59d82ef6d8a2f4eb514b29a10f804bdbcb03fe6e358b6eac8"
+    },
+    {
+      "path": "src/audio/mastering.py",
+      "bytes": 10627,
+      "lines": 279,
+      "sha256": "09c7ef7994a02a89a4dd00e636874c9723e7535d164ee1ed581f85b445d26884"
+    },
+    {
+      "path": "src/audio/sfx_synth.py",
+      "bytes": 8284,
+      "lines": 238,
+      "sha256": "e30cf21bd0b88007e0eacdd4feaf522a4cd86081e6a3f8869df804e590ab2ac7"
+    },
+    {
+      "path": "src/comfy/client.py",
+      "bytes": 17077,
+      "lines": 412,
+      "sha256": "f7edc9ed453ac7be198cd37c9ce8cccef2164061cdd82ac3ddbdaa659a483a79"
+    },
+    {
+      "path": "src/compiler/__init__.py",
+      "bytes": 730,
+      "lines": 22,
+      "sha256": "eb062b9a4610b1533ee8d736ca46c288ee9a0f63d3563989b8df63c48e5c27a9"
+    },
+    {
+      "path": "src/compiler/shot_compiler.py",
+      "bytes": 13001,
+      "lines": 279,
+      "sha256": "6eb4a7ed8009bbf666b99ca1ffd2f81c0938c8cba9d8dc71c3929e773ba0fb62"
+    },
+    {
+      "path": "src/core/__init__.py",
+      "bytes": 352,
+      "lines": 10,
+      "sha256": "b87b0a45aa79303dddc9335b15e6bd38a90d8c2aa848eba41f2bdaf47b270e2c"
+    },
+    {
+      "path": "src/core/entity_binder.py",
+      "bytes": 13918,
+      "lines": 313,
+      "sha256": "eaff8699b981e3b530e7216bd25ce8dae966c4c82322ab6a6295a0d61d960abc"
+    },
+    {
+      "path": "src/ingest/__init__.py",
+      "bytes": 502,
+      "lines": 16,
+      "sha256": "93fca3cae17effab60507d1de9050f22632e3fba159f1dc8417caa4d73a43eec"
+    },
+    {
+      "path": "src/ingest/cleanroom_ingest.py",
+      "bytes": 7143,
+      "lines": 152,
+      "sha256": "284eebae41b50ff1d6dd6c78b8dfea81fab1a5941deee7d61967760ba36bd651"
+    },
+    {
+      "path": "src/llm/client.py",
+      "bytes": 11525,
+      "lines": 296,
+      "sha256": "3f36aa6ef88db3d877dd3a8238c896f0354f3af26b6b66cf92ec696aecc23e99"
+    },
+    {
+      "path": "src/presets/__init__.py",
+      "bytes": 116,
+      "lines": 3,
+      "sha256": "8bcf221589636ceec4d841b44996e6086fe017ab78570f1c983638d3aac6b69c"
+    },
+    {
+      "path": "src/presets/skill_manager.py",
+      "bytes": 33320,
+      "lines": 764,
+      "sha256": "2ce9a149e4047938c3b1eb3ef1fb30a8c4e0a5a32e8fcda5954b1bb35db14d6e"
+    },
+    {
+      "path": "src/presets/styles.py",
+      "bytes": 82858,
+      "lines": 1571,
+      "sha256": "c935f2653435935bc2cee200cde44561a67a934b992d9af79266634673bb5a26"
+    },
+    {
+      "path": "src/presets/templates_mgr.py",
+      "bytes": 19693,
+      "lines": 431,
+      "sha256": "4fb01f6884d17b677672bafef43c6edb13bd4bfcc12bfc5cc897b81bb3239bea"
+    },
+    {
+      "path": "src/stages/asset.py",
+      "bytes": 54272,
+      "lines": 1131,
+      "sha256": "6d1ae2a0a89548b6965761aef1d0c7dbb10ccedb8ac48f8891dd87e168ff29c7"
+    },
+    {
+      "path": "src/stages/batch_book.py",
+      "bytes": 21109,
+      "lines": 463,
+      "sha256": "4bfd8d6baace31bb70862deeb453e97f52e2cf4be7899c7a6f025d6947c8e667"
+    },
+    {
+      "path": "src/stages/bible.py",
+      "bytes": 16556,
+      "lines": 304,
+      "sha256": "c0db037740fc44df69f86545f8052e7d9e48977e22745864505371e115966648"
+    },
+    {
+      "path": "src/stages/export.py",
+      "bytes": 9367,
+      "lines": 226,
+      "sha256": "b3675a22ba0c2382851c0329b5c923be8ad6da590fd667887eff41996e973a01"
+    },
+    {
+      "path": "src/stages/ideation.py",
+      "bytes": 23517,
+      "lines": 519,
+      "sha256": "c1ca689927592da43b26585cfb15b20841313045634fdf7c016e7f66eeaddbbc"
+    },
+    {
+      "path": "src/stages/merge.py",
+      "bytes": 65450,
+      "lines": 1625,
+      "sha256": "7cafe8c74f38429b9958e8d8788a0cba0ad01810c56eb4ccbbd8b6795a7827d2"
+    },
+    {
+      "path": "src/stages/music.py",
+      "bytes": 8331,
+      "lines": 199,
+      "sha256": "3e2501c89502ded6e52f76256d08da9b53749b6f3158adcb801197994a0eb5ee"
+    },
+    {
+      "path": "src/stages/novel_parser.py",
+      "bytes": 7104,
+      "lines": 181,
+      "sha256": "ac97ee4f418ff13f37a5745111c4d4d88c5a65d78bfe721075fac1cdf3c90237"
+    },
+    {
+      "path": "src/stages/novel_writer.py",
+      "bytes": 24741,
+      "lines": 482,
+      "sha256": "8906eb3c5eea868a1e72f2e8fa74f42b72aa6a509f488b4b9ad2462a38000f57"
+    },
+    {
+      "path": "src/stages/playground.py",
+      "bytes": 12112,
+      "lines": 288,
+      "sha256": "7dab5803b278304a3c733911aa771fb1112c8b885843804f45e65f8ac58a3773"
+    },
+    {
+      "path": "src/stages/prompt.py",
+      "bytes": 69843,
+      "lines": 1484,
+      "sha256": "78aee9b7d77d3c6358a39f8ff4d8835f5f3f21f402d4b8865ab3a204d216d035"
+    },
+    {
+      "path": "src/stages/qa.py",
+      "bytes": 18711,
+      "lines": 400,
+      "sha256": "1e9f05856f8786dd571726a7b802a54144eaec223484f78d7b3c076a829067ba"
+    },
+    {
+      "path": "src/stages/script.py",
+      "bytes": 18679,
+      "lines": 388,
+      "sha256": "157741a5de72be4cb877f00fd6f075376531d87bf2e527b8556648474f478e6f"
+    },
+    {
+      "path": "src/stages/spack.py",
+      "bytes": 12981,
+      "lines": 298,
+      "sha256": "a26770734b513040110348fe58932a36a6bcce342522cf59e1787bf8a3bdbd1f"
+    },
+    {
+      "path": "src/stages/video.py",
+      "bytes": 78961,
+      "lines": 1754,
+      "sha256": "13f1014ee37f5a2b5d6744818b8b87de34ab96d80bd2710b385045271ca2dc0c"
+    },
+    {
+      "path": "src/stages/voice.py",
+      "bytes": 36823,
+      "lines": 763,
+      "sha256": "58c37c2fcd1786a5be6ef14e5675a2f92fed9271c52219d66108beecb297feaa"
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "bytes": 128,
+      "lines": 3,
+      "sha256": "e8e7a13cff7426021241ac8da22bd26a479424358c19d121259aaa3d2aed94e3"
+    },
+    {
+      "path": "src/utils/error_doctor.py",
+      "bytes": 6477,
+      "lines": 152,
+      "sha256": "9b09ced42974dc235d4551398f80bc2aec47bc9cc266dde9456c3e3e92ee1d75"
+    },
+    {
+      "path": "src/utils/qrcode_svg.py",
+      "bytes": 11679,
+      "lines": 331,
+      "sha256": "196136146aa370621c88753eae06210289c03a536a47c56bbbfd98efd97f5c6c"
+    },
+    {
+      "path": "src/utils/storage_cleaner.py",
+      "bytes": 16017,
+      "lines": 365,
+      "sha256": "4955c9f9f83320787220da2001505a969c5fca17ac2bc31eca811340515a3672"
+    },
+    {
+      "path": "src/utils/sync_public_showcase.py",
+      "bytes": 14753,
+      "lines": 279,
+      "sha256": "d6408a892874cdbed278ff8f4d4b361de4d7c0ecfb815bb082c1e13316214451"
+    },
+    {
+      "path": "src/web/__init__.py",
+      "bytes": 132,
+      "lines": 3,
+      "sha256": "602cbed179ca129167860737f6a95e6a3a087da0304fbb4c5a63811e8d9e680f"
+    },
+    {
+      "path": "src/web/app.py",
+      "bytes": 194309,
+      "lines": 4692,
+      "sha256": "b5b2360ebe0e14567d64db156fe55b4162711daaea9dda1d38738f6cef5ffa8b"
+    },
+    {
+      "path": "src/web/static/app.js",
+      "bytes": 393696,
+      "lines": 8883,
+      "sha256": "4b9e6c1c17e2ecad9f1eb0d1f45226e455ba6e81719b49fc5e702c27dae88796"
+    },
+    {
+      "path": "src/web/static/assets/bento-cast-lock.webp",
+      "bytes": 14612,
+      "lines": 0,
+      "sha256": "ca85c44a55368ccd2250b92834fe884fd2e7184741b9452ab554c22e4dc374c9"
+    },
+    {
+      "path": "src/web/static/assets/bento-hero-cinema.webp",
+      "bytes": 57504,
+      "lines": 0,
+      "sha256": "4f02459c1b6e8255c9ded4bdad7ea38f14d3c8e9235f207f7eb45c8048eb040f"
+    },
+    {
+      "path": "src/web/static/assets/bento-novel-batch.webp",
+      "bytes": 22526,
+      "lines": 0,
+      "sha256": "fa89c54604674e0a501f3daa996cc625321fa5b2fdc9e11e794c6f3106fccbd1"
+    },
+    {
+      "path": "src/web/static/assets/bento-voice-wave.webp",
+      "bytes": 11268,
+      "lines": 0,
+      "sha256": "206fe98e0d54bc7a99be24a2e7020ba584c969298e52b04c13b9f6b09a05d44c"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-anime2d.webp",
+      "bytes": 23472,
+      "lines": 0,
+      "sha256": "78ccf79236d9d5ab3392c46c2799971f46dea47731ae1a84b55f5cde30b297f3"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-art.webp",
+      "bytes": 21394,
+      "lines": 0,
+      "sha256": "567dc8f009b8d039f8aa505d33bd85205c33f94837234843e448ed32f1abea9b"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-cg3d.webp",
+      "bytes": 28486,
+      "lines": 0,
+      "sha256": "4b6e43a48ab6809b8753224959b2a087440d30c6cdb362f0f5f429b6606f2103"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-comic.webp",
+      "bytes": 26516,
+      "lines": 0,
+      "sha256": "d34ce499f985afc64f8e91c8b2734f969994c4c7a9802f17e62e40affca4a531"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-cult.webp",
+      "bytes": 26570,
+      "lines": 0,
+      "sha256": "d577f609b9e3a7ba76993d0f01f68cd892c37b1f816e72a66e4abcc70fb071b8"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-live.webp",
+      "bytes": 25640,
+      "lines": 0,
+      "sha256": "9751988105ed0dc6e268b0d1e30068dd2b370d128af4f528bfa0ce3672970597"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-scifi.webp",
+      "bytes": 13138,
+      "lines": 0,
+      "sha256": "8c5e5f6df25e7e4d71fd0a89f8fae92c71e405888777f0fd250230fd12d16bca"
+    },
+    {
+      "path": "src/web/static/assets/style-grp-trend.webp",
+      "bytes": 41144,
+      "lines": 0,
+      "sha256": "621ee1bb21e8b7787b99412eb31536792f5d91dea049b625c607dde1dac00ddb"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_dark_seinen.webp",
+      "bytes": 27556,
+      "lines": 0,
+      "sha256": "42930e0108038372777deb673b1eb89689e0716e4f3acc10099fb8f48ca80e75"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_dunhuang_gold.webp",
+      "bytes": 79392,
+      "lines": 0,
+      "sha256": "9d76dc4fcd3ee146d2fe010f1f35d6e208f28ebd8bb7f89818eb4bcf18213cf3"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_ghibli_pastoral.webp",
+      "bytes": 66554,
+      "lines": 0,
+      "sha256": "e23a71fc0ccddf05fe0b519f61402a9846082c43360a862468f45df82a1b1d9b"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_guofeng_xianxia2d.webp",
+      "bytes": 50650,
+      "lines": 0,
+      "sha256": "408072718c5f1ec48e570aa3a23db4cbcfb1a6354a2261f87ce4a25ccc0bb1ed"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_kr_webtoon.webp",
+      "bytes": 49542,
+      "lines": 0,
+      "sha256": "fdf33ad82ae5b227d00fb38551ba10f5982be27f0b5562d7a92e73046ef82cff"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_neon_trigger.webp",
+      "bytes": 80132,
+      "lines": 0,
+      "sha256": "dd3ba973aa987b5cab642da9e31ac50b1609bb4616e83bcd90c69fbbe2e5aa89"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_retro_cel.webp",
+      "bytes": 29060,
+      "lines": 0,
+      "sha256": "8ad538353bbbfc3532ccc0ce4c410b9bbdd03d6136998ddee7dc957898717d1d"
+    },
+    {
+      "path": "src/web/static/assets/styles/anime_shinkai_light.webp",
+      "bytes": 57954,
+      "lines": 0,
+      "sha256": "ff389212573933d3595551280dc45f58cafc11281e7738682eae1561e9e70251"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_blue_green_shanshui.webp",
+      "bytes": 40874,
+      "lines": 0,
+      "sha256": "1fbf6065aebe5b3f5122f172ad961250ccafd344717aea3cca4edee3d7d33897"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_gongbi_silk.webp",
+      "bytes": 43386,
+      "lines": 0,
+      "sha256": "1a077d15b94faa3a8698aeddd6e049362c7d8438e3f5cbc9f1df8be005531d89"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_ink_zen.webp",
+      "bytes": 37752,
+      "lines": 0,
+      "sha256": "6964ba892ca59ced06c398971a288e0ff74f63cb20fcf3ae009679a7130d62f3"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_lacquer_gold.webp",
+      "bytes": 57472,
+      "lines": 0,
+      "sha256": "cf5f472457f7d16214b23ba121cc7298c7edf184cd2aa3d49cdcd9251d23a012"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_oil_impasto.webp",
+      "bytes": 35100,
+      "lines": 0,
+      "sha256": "75cfce9dee31139907d3fb96476723da9c6b4472839733259029c37daef13a91"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_shadow_puppet.webp",
+      "bytes": 87740,
+      "lines": 0,
+      "sha256": "85ac26bbca5496d0882f861227eb1209ba043b914c3d6a9dcae75819c0aa5fb0"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_ukiyoe_wave.webp",
+      "bytes": 64262,
+      "lines": 0,
+      "sha256": "67890921176e9d837586203bbd9183a8fad504462f105ceaa083ef7e344466b4"
+    },
+    {
+      "path": "src/web/static/assets/styles/art_woodblock_print.webp",
+      "bytes": 92380,
+      "lines": 0,
+      "sha256": "7fc91018261883786d60f052ac90f9981b85e9e5f1d71b1ced7af22398e0f8cf"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_arcane_painterly.webp",
+      "bytes": 25832,
+      "lines": 0,
+      "sha256": "2887627b6cb2b5dba1da92f2531ddb7b6e31c04c8afa2cea77057b8aec92fe0b"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_blindbox_chibi.webp",
+      "bytes": 20258,
+      "lines": 0,
+      "sha256": "e058b5433988b6cf312f8db6b14fb273d5060988a3bca66d40ba1b2c15142e2b"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_clay_stopmotion.webp",
+      "bytes": 49878,
+      "lines": 0,
+      "sha256": "779f86c5ffd22480843711b81ba14b01f06732cf3ef5159249ab7053599e68db"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_cyber_mecha.webp",
+      "bytes": 50572,
+      "lines": 0,
+      "sha256": "a8f541b68d5b544f98c158a348149eb29f67ab682ea5b71b9347774c2643d556"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_origami_lowpoly.webp",
+      "bytes": 38778,
+      "lines": 0,
+      "sha256": "72d8cff3b8699b7d876f7218c7d99271a49fdb0b07eb8cf49d9e2c0d4afeabcd"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_pixar_stylized.webp",
+      "bytes": 52620,
+      "lines": 0,
+      "sha256": "7cac8d01dbaeb44ee3946e0f413cdfb95d666c9d4e1e3b8e45ed3a22c9d36107"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_porcelain_puppet.webp",
+      "bytes": 33030,
+      "lines": 0,
+      "sha256": "c482a387c6361bfbc2c48712b17989ede371cf707223a85c3642b71b28288191"
+    },
+    {
+      "path": "src/web/static/assets/styles/cg_ue5_guoman.webp",
+      "bytes": 60500,
+      "lines": 0,
+      "sha256": "40ceec5582429ee5949e41de248a9493a357f95772bc10b08077c87a77134554"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_american_noir.webp",
+      "bytes": 84438,
+      "lines": 0,
+      "sha256": "62e953bc3abc0af69bba5d047487a8ff11e97b330e57b97e2dbf2c26ee752e04"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_charcoal_sketch.webp",
+      "bytes": 47322,
+      "lines": 0,
+      "sha256": "f410fc7bb2676f3faeeb545e21f52ac8c15567e5c7c9c96a4418f80e2a064547"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_cloisonne_enamel.webp",
+      "bytes": 101504,
+      "lines": 0,
+      "sha256": "8edfe40577eeff8e8f2f9dd5857aed19d93f01e27e2fd5af5d41879fe77368d2"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_manga_screentone.webp",
+      "bytes": 97244,
+      "lines": 0,
+      "sha256": "16e3860e6c3caf10557402d5f95801d01ebe04725b4a669f1deb62b0d195c332"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_paper_diorama.webp",
+      "bytes": 45288,
+      "lines": 0,
+      "sha256": "8ca8b9e7673ae6cafccf11b9355c80803fdc9e7444e077963eddebcc587f7d9f"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_pixel_hd2d.webp",
+      "bytes": 50102,
+      "lines": 0,
+      "sha256": "e4d41a5f2f0d4611b929a93a1a0725664300a70f74a307466c071a5563cadddf"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_stained_glass.webp",
+      "bytes": 83346,
+      "lines": 0,
+      "sha256": "90d2885db46f956d69e1ebbdad0b3fa4bb35ff85b494ae62327813f58bb2b8d7"
+    },
+    {
+      "path": "src/web/static/assets/styles/comic_watercolor_storybook.webp",
+      "bytes": 78724,
+      "lines": 0,
+      "sha256": "8898b33af03eb6a1cfa8c655a23dfb65234d8971f3cbed2b282f886dcad103ce"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_ancient_myth.webp",
+      "bytes": 48006,
+      "lines": 0,
+      "sha256": "4d63d7fa9690138552631636d8ce250c41cac10d1640bf460c36b95a91735e5d"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_cyber_taoist.webp",
+      "bytes": 61260,
+      "lines": 0,
+      "sha256": "39922bbbd5297d6ebc9182c2c7dea7a783e500dc2e5fdbf260c1531612031e2e"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_dark_gu.webp",
+      "bytes": 32552,
+      "lines": 0,
+      "sha256": "4c7577b4fd579b4f013d346df84910ceec9f42cee1a91df750fe99cde5e8f1d0"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_nether_spiderlily.webp",
+      "bytes": 25512,
+      "lines": 0,
+      "sha256": "a4cbb4b647c4b4ffd8311ddd892d62e5deadd92a993d2209d5150e76d562f599"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_tang_yaojing.webp",
+      "bytes": 63380,
+      "lines": 0,
+      "sha256": "ee995ae59888b894db8103093d177d8d97352b3cac104440f35a359072325d6c"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_wuxia_blade.webp",
+      "bytes": 60318,
+      "lines": 0,
+      "sha256": "7841fb7d8c065e97b3316e3e4bc9774e34bdc6722ed3d8a088ed6854bcaae59b"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_xianxia_silk.webp",
+      "bytes": 30574,
+      "lines": 0,
+      "sha256": "11ec15b5e33062758ab2673961ebe4b0ff37a03f4c5fb35e19ed2c1c079e5fa2"
+    },
+    {
+      "path": "src/web/static/assets/styles/cult_zen_golden_temple.webp",
+      "bytes": 67468,
+      "lines": 0,
+      "sha256": "8da24dfbd3305497a1fa14d4487cc4ecf0845709e0c67f5b826f2f6779322a64"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_desert_western.webp",
+      "bytes": 32676,
+      "lines": 0,
+      "sha256": "60666c2ca4d7d150541f57ded2127815630c506d2073deac52c96fe29bdab1ee"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_era_1970s.webp",
+      "bytes": 39194,
+      "lines": 0,
+      "sha256": "9696222af01cff17439d7ea656c6296ea93904a99e2af551b758fb90a2c3465a"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_hk_neon90s.webp",
+      "bytes": 25630,
+      "lines": 0,
+      "sha256": "9b8cfda8d47856c308657fc6d719d9570d76bccf806600f8e4bcc12737208aad"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_japanese_airy.webp",
+      "bytes": 19556,
+      "lines": 0,
+      "sha256": "1e6fc9b33be17259bef5590023efb1ca99a1a75fec63b86b002225619c69b86d"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_modern_35mm.webp",
+      "bytes": 22980,
+      "lines": 0,
+      "sha256": "f48363d9c756538fa8d8f2416a868a0efc4ade6acc0db20995c64da4c069d7b5"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_noir_thriller.webp",
+      "bytes": 32326,
+      "lines": 0,
+      "sha256": "533d13e91f4ea58b8bced3c5d27c9fdd35ec643efc4cfacd79506fca052a9cee"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_palace_epic.webp",
+      "bytes": 26286,
+      "lines": 0,
+      "sha256": "7f80dc00166fa24e9f87028ae4bcf0739b05667d16ce32b8b3dbb8759e755712"
+    },
+    {
+      "path": "src/web/static/assets/styles/live_republican_spy.webp",
+      "bytes": 18518,
+      "lines": 0,
+      "sha256": "07d09b2e011fdeb30dca3218fa77ec2d6720dcbbb6c459b35d8c2d526912b941"
+    },
+    {
+      "path": "src/web/static/assets/styles/scifi_solarpunk_eden.webp",
+      "bytes": 73286,
+      "lines": 0,
+      "sha256": "1c4c471e73a7c3b0d25b4226fe92bdcaedca2d47b625d6f0af776c0e842fe291"
+    },
+    {
+      "path": "src/web/static/assets/styles/scifi_space_opera.webp",
+      "bytes": 24228,
+      "lines": 0,
+      "sha256": "5833fa8c28d4c5aebe1f8a5271d7503acceaf5e2665147dab13cfc10e6fc49bb"
+    },
+    {
+      "path": "src/web/static/assets/styles/scifi_steampunk_brass.webp",
+      "bytes": 44352,
+      "lines": 0,
+      "sha256": "560bbc61ecad99e453a970863c4601cb280618e6964f6b25452cd49e0312a726"
+    },
+    {
+      "path": "src/web/static/assets/styles/scifi_wasteland_sand.webp",
+      "bytes": 50826,
+      "lines": 0,
+      "sha256": "814543f95b9eb4f219beaedffb5c6e2816bba7a137e6c33f616fdc0639a0e5f6"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_apocalypse_ice.webp",
+      "bytes": 54976,
+      "lines": 0,
+      "sha256": "a962ddf39d22d65753139c7141093103acfb3b0e1c5a116ca877740cd8bc9315"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_cyber_neon.webp",
+      "bytes": 39142,
+      "lines": 0,
+      "sha256": "575dc57e718afd19a91004ccc2dd6d276cd02644c3ea558e11eb688018a33920"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_folklore_horror.webp",
+      "bytes": 36092,
+      "lines": 0,
+      "sha256": "cf1a711a13392fc769f8d24e86ec13d73771e5142dee7c5ab28574d3e34c2e59"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_liminal_backrooms.webp",
+      "bytes": 13408,
+      "lines": 0,
+      "sha256": "2242870e450664bf874afce7d7aa942cd8c3063fdeccdecf69fdfa5303903cbf"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_retro_y2k_dream.webp",
+      "bytes": 17142,
+      "lines": 0,
+      "sha256": "028219fb5d53bdb9df383de427fd51cd7ae27b829ab7eaaee3ea3c007a1f7fda"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_sweet_romance.webp",
+      "bytes": 35062,
+      "lines": 0,
+      "sha256": "9a8db84befa305bd525fbd0f8ef29662fbb7180f7dca71f18007f4363a69c4ff"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_tactical_warfare.webp",
+      "bytes": 29792,
+      "lines": 0,
+      "sha256": "1a1acbd7ba9068fdc4d6a9d610f091465c73e22ab692d217d2fb148ff4a96f10"
+    },
+    {
+      "path": "src/web/static/assets/styles/trend_zaibatsu_lux.webp",
+      "bytes": 28352,
+      "lines": 0,
+      "sha256": "cdbdd83d3987626820d916cc36b4760263b8bcab2c80ce1722af5b71d75d791c"
+    },
+    {
+      "path": "src/web/static/assets/styles/west_crimson_gothic.webp",
+      "bytes": 29422,
+      "lines": 0,
+      "sha256": "b585014647ee6b7502c4811eea472ac73135b9d0df63f4dc335c39e1b2d7a1f8"
+    },
+    {
+      "path": "src/web/static/assets/styles/west_dark_souls.webp",
+      "bytes": 15598,
+      "lines": 0,
+      "sha256": "deed20bffd17ed1c922127a9cfd35db3de9792264832981e004a0cfb4b8bc9ee"
+    },
+    {
+      "path": "src/web/static/assets/styles/west_eldritch_sea.webp",
+      "bytes": 12168,
+      "lines": 0,
+      "sha256": "2953b89bf28745bc5eb012e6d5ee035daebb574e37762b431e64e3459068ece3"
+    },
+    {
+      "path": "src/web/static/assets/styles/west_elven_high_fantasy.webp",
+      "bytes": 86670,
+      "lines": 0,
+      "sha256": "33afb20da572aaad6d3c31916c48d9a66428b77ffcf00b4c243bdb7c5235a554"
+    },
+    {
+      "path": "src/web/static/index.html",
+      "bytes": 183911,
+      "lines": 2666,
+      "sha256": "6fbe05585a23e3d9d85bea5da1dfba16e0dd43da3190044cb1dacddcdbf22489"
+    },
+    {
+      "path": "src/web/static/modules/analytics-view.js",
+      "bytes": 25602,
+      "lines": 609,
+      "sha256": "5260f777c1011dca59528b878dc5feea9564ff774669c0c941e7a1addaa937af"
+    },
+    {
+      "path": "src/web/static/modules/asset-hub.js",
+      "bytes": 50835,
+      "lines": 1066,
+      "sha256": "4bf40b80009c8e68e23bbb2468f15f1f20ec1f815acd46d36a15a55be8441137"
+    },
+    {
+      "path": "src/web/static/modules/audio-wave.js",
+      "bytes": 13392,
+      "lines": 367,
+      "sha256": "694c4f7be5e07f28aa7693f66ab815a88534c3ac8c9a106eb1a182f9d2b31ef1"
+    },
+    {
+      "path": "src/web/static/modules/casting-accel.js",
+      "bytes": 17529,
+      "lines": 472,
+      "sha256": "23ce9223f78328241a3e27dc4784589c2480fcbdf5791e248c77ace2e02b73dc"
+    },
+    {
+      "path": "src/web/static/modules/clip-trimmer.js",
+      "bytes": 27190,
+      "lines": 773,
+      "sha256": "e0101a1d09d99583dcce761e3ee2e3f0695e33d964a0924818223b615e5c5f29"
+    },
+    {
+      "path": "src/web/static/modules/composer-specs.js",
+      "bytes": 3934,
+      "lines": 92,
+      "sha256": "a5bbda3b8df9645e2f351cb910a168067029b0c2c7520cfcc1cdb6b502d631e4"
+    },
+    {
+      "path": "src/web/static/modules/director-chat.js",
+      "bytes": 18860,
+      "lines": 487,
+      "sha256": "64a4f6f5016e67a76a9d06c153261ada539d8f213bac3e292333e5ab0ad58440"
+    },
+    {
+      "path": "src/web/static/modules/idea-poster.js",
+      "bytes": 16391,
+      "lines": 417,
+      "sha256": "0416e4397c03a041eb0151de7d1566c6dd267be4cb42926fd71f7690a52f5083"
+    },
+    {
+      "path": "src/web/static/modules/intuitive-guide.js",
+      "bytes": 33393,
+      "lines": 925,
+      "sha256": "dd8e16694838dd123ffb2fae4661827142594a90d931d033072be448cc61be4c"
+    },
+    {
+      "path": "src/web/static/modules/keyframe-mapper.js",
+      "bytes": 17753,
+      "lines": 428,
+      "sha256": "3b21f328b75d3edf1762389b97481901db4dfefc648c517b17660d4f9479e94e"
+    },
+    {
+      "path": "src/web/static/modules/nle-timeline.js",
+      "bytes": 104025,
+      "lines": 2752,
+      "sha256": "935409155f9c0a02db15adc18b91b3ad91b3cee7679bd75a918de34223755713"
+    },
+    {
+      "path": "src/web/static/modules/novel-studio.js",
+      "bytes": 26858,
+      "lines": 731,
+      "sha256": "1a848126e5d1d93df113d4d959e14fc07899918b4bda760346778ded44a350c3"
+    },
+    {
+      "path": "src/web/static/modules/poll-scheduler.js",
+      "bytes": 3923,
+      "lines": 126,
+      "sha256": "bcb4d1f518e373e72c9e4ccc935a8525adcc083ca7605d041c1f2c80d87cfe1e"
+    },
+    {
+      "path": "src/web/static/modules/shortcuts-a11y.js",
+      "bytes": 8625,
+      "lines": 218,
+      "sha256": "8598ee5fed8af71047b01fcdf1846e1b010a189f20bb67654497234330e42536"
+    },
+    {
+      "path": "src/web/static/modules/studio-player.js",
+      "bytes": 13465,
+      "lines": 363,
+      "sha256": "9d9db4d1e1a64b9fddef3ac7584205e652719ae047717f6f37b9615d24d7a7f4"
+    },
+    {
+      "path": "src/web/static/modules/subtitle-studio.js",
+      "bytes": 26809,
+      "lines": 687,
+      "sha256": "71818b71d636474e6ff0c83d596c8ff2ed679786511bd839d9f1e6fba73245b0"
+    },
+    {
+      "path": "src/web/static/style.css",
+      "bytes": 290163,
+      "lines": 13002,
+      "sha256": "84e0b5124a99789ee0d1708d4bb772155541a6c678a3df5c429b3ef8a17ec130"
+    },
+    {
+      "path": "src/web/worker.py",
+      "bytes": 21347,
+      "lines": 505,
+      "sha256": "241a1813fa5218b944c3d9f6a0fe211236e17bfac1026a8369bb967ceed80b7c"
+    },
+    {
+      "path": "start_web.cmd",
+      "bytes": 421,
+      "lines": 12,
+      "sha256": "444dcd4efaec0c3dbc28b905f1e889242f6cfc92e30b61a04b0392f9ddd8fd5f"
+    },
+    {
+      "path": "tests/test_acceptance.py",
+      "bytes": 6995,
+      "lines": 196,
+      "sha256": "31ac3c91853e68ca9186e07d6d73729a5bdb4ca98d3ca834d1c07f6be7ebf918"
+    },
+    {
+      "path": "tests/test_asset_studio_and_resizable_ux.py",
+      "bytes": 11565,
+      "lines": 217,
+      "sha256": "ecdb867b2411b7df295b007c1fc01797d6e73faca6b3f3e33fa5beaf243972e9"
+    },
+    {
+      "path": "tests/test_batch_book_and_audio_ui.py",
+      "bytes": 15009,
+      "lines": 295,
+      "sha256": "0ad96af5d44f0c4b729a22e33707b88723abf48973196c7341cca4caa1d77282"
+    },
+    {
+      "path": "tests/test_m1_long_novel_spack.py",
+      "bytes": 9689,
+      "lines": 221,
+      "sha256": "bad08716b3b34ab52847e21999eaa6b4d7d766d8b806e581e8e32e3aa1e35964"
+    },
+    {
+      "path": "tests/test_m2_voice_vsr_music.py",
+      "bytes": 19083,
+      "lines": 411,
+      "sha256": "5e6d856f0f8a85e45d863792e7e0625d673291566712208f1e8055543298b080"
+    },
+    {
+      "path": "tests/test_m3_styles_variant_qr_playground.py",
+      "bytes": 15418,
+      "lines": 319,
+      "sha256": "11bddfd634a77722701f3d55ae42a051adf51cad63a6fd0f3a5237c0dfb9deb4"
+    },
+    {
+      "path": "tests/test_m4_asr_guard_candidates_stages_export.py",
+      "bytes": 9080,
+      "lines": 194,
+      "sha256": "35b5d8551b2ee39f9af0263062a77eee7b34d05ae4c66d8a154abc5e7811bf39"
+    },
+    {
+      "path": "tests/test_m5_polish_full_parity.py",
+      "bytes": 11251,
+      "lines": 236,
+      "sha256": "5957649b8edd771e943381944fd080cbd28aae0d08e735070a72ead6ff2bd356"
+    },
+    {
+      "path": "tests/test_phase2_studio.py",
+      "bytes": 5206,
+      "lines": 121,
+      "sha256": "956b305a976f5629cc95aba8c1b24eb834663064ba8a473d01887689b0b2fc90"
+    },
+    {
+      "path": "tests/test_qa_anti_goof_guards.py",
+      "bytes": 12979,
+      "lines": 226,
+      "sha256": "cf205b7746940c40b2fb211bcfbd620200c94ded63b87b2f2dd65234b9e231ab"
+    },
+    {
+      "path": "tests/test_ui_smoke.py",
+      "bytes": 9639,
+      "lines": 208,
+      "sha256": "c4687fcd2a0ea9e0b155906aa485154a63ef8aa67b7bd9a249f74241cae9b608"
+    },
+    {
+      "path": "tests/test_unit_core.py",
+      "bytes": 7294,
+      "lines": 157,
+      "sha256": "6ac92948675946c956a0fe9e93aef0a2a67bfa544b54620374809fc7494a6039"
+    },
+    {
+      "path": "tests/test_v100_cleanroom_arch_and_skills.py",
+      "bytes": 28979,
+      "lines": 533,
+      "sha256": "0532c51326c0644c6f2274c37027544caa28506ca72f30f7acf29922ba0d2b15"
+    },
+    {
+      "path": "tests/test_v5_engineering_and_analytics.py",
+      "bytes": 12714,
+      "lines": 238,
+      "sha256": "52370b92b765a9b9384de71d79f4da094570562addc62fac3011385f9c61ed31"
+    },
+    {
+      "path": "tests/test_v63_intuitive_affordance_ux.py",
+      "bytes": 33664,
+      "lines": 564,
+      "sha256": "db39e88c465a20eed427a0b7527aabd1f33f20ec966d2918236d6c754458500e"
+    },
+    {
+      "path": "tests/test_v64_style_previews_and_picker.py",
+      "bytes": 25128,
+      "lines": 428,
+      "sha256": "1f1f7a76babe2841ecebbd4d5725cb5d8984c464e42cb4b1ed851c3d11a7432a"
+    },
+    {
+      "path": "tests/test_v6_aigc_bento_home.py",
+      "bytes": 38492,
+      "lines": 647,
+      "sha256": "3775cd9a1834a9de037385e4f0aaea1e480a8abdaa3cffeedca5f47a771c4926"
+    },
+    {
+      "path": "tests/test_v70_m1_trimmer_resilience.py",
+      "bytes": 17190,
+      "lines": 353,
+      "sha256": "45502b2653c089c7111b306a118dde12169f4db99fdaa19fe33f8e0e9ac38a7a"
+    },
+    {
+      "path": "tests/test_v70_m2_casting_efficiency.py",
+      "bytes": 18449,
+      "lines": 335,
+      "sha256": "18c4d528e97668657120e5a52637320ccadcf0a4d3b675a335e23d7cb877bc46"
+    },
+    {
+      "path": "tests/test_v70_m3_agent_and_storage.py",
+      "bytes": 21763,
+      "lines": 441,
+      "sha256": "fbc18c37d5b9336216a486d98a5947f51c5bad5f94da493cbd1724dd522a00ae"
+    },
+    {
+      "path": "tests/test_v70_m4_keyframes_and_mapper.py",
+      "bytes": 14821,
+      "lines": 294,
+      "sha256": "d710964df5cebc8f5109e2f516cc61ce7815512fd1fb85e5f9729375b640c59d"
+    },
+    {
+      "path": "tests/test_v80_final_commercial_suite.py",
+      "bytes": 29684,
+      "lines": 659,
+      "sha256": "c0d838eb48f36bc4b2b0caf266a99636d4731565d7c72cea180018da1e6294d5"
+    },
+    {
+      "path": "tests/test_v81_expanded_64_styles.py",
+      "bytes": 9514,
+      "lines": 187,
+      "sha256": "f2e9ee90ba4360fd4fd50a5cb49959183ac101b97f806ad322dd085b0e14c76d"
+    },
+    {
+      "path": "tests/test_v90_design_tokens_and_composition.py",
+      "bytes": 18750,
+      "lines": 350,
+      "sha256": "36febd2f4b34e06ced9889bbd7c75ffc1ecfeba1eacf1b5579f40a29d5986b00"
+    },
+    {
+      "path": "tests/test_v92_concat_nle_studio.py",
+      "bytes": 24175,
+      "lines": 494,
+      "sha256": "1d90f4a9daabda42ac1271fb23e2c9743ced6d224db8dd3d72191b15121b46d7"
+    },
+    {
+      "path": "tests/test_v93_cleanroom_skills_and_h3_polish.py",
+      "bytes": 25710,
+      "lines": 526,
+      "sha256": "c59d0d8f5ae9a59d2a56f0697bd408a52385110fd9aac37d89ea989d8c1ae77e"
+    },
+    {
+      "path": "tests/test_v94_onboarding_and_batch_default.py",
+      "bytes": 11013,
+      "lines": 246,
+      "sha256": "1f8c5234d3ed656516998164c32b7f6a1f159add75dddeafef032b09cbdefd1b"
+    },
+    {
+      "path": "tests/test_v95_video_style_anti_drift.py",
+      "bytes": 10428,
+      "lines": 208,
+      "sha256": "747b950b6525711f2734f0906104a73b48ece3fd334f33b090b4cec8d7c9211e"
+    },
+    {
+      "path": "tests/test_v96_native_multishot_hardcut.py",
+      "bytes": 7634,
+      "lines": 134,
+      "sha256": "4cdd489bd2de6a72bab97b2f3aed5f997675696f9009a991e4a37fc1da7a6b51"
+    },
+    {
+      "path": "tests/test_v97_prompt_novel_studio.py",
+      "bytes": 14552,
+      "lines": 313,
+      "sha256": "54bf5d5d3c3214d12625b8b28fff1f6d6a052a8e9f4a4272f13dd21b60e85cec"
+    },
+    {
+      "path": "tests/test_v98_embedded_delivery_and_analytics.py",
+      "bytes": 13241,
+      "lines": 230,
+      "sha256": "6cd618eec94a9b435322e7eff64971883ff3e2625cdcf93d75843d734085db1f"
+    },
+    {
+      "path": "tests/test_v99_resizable_refs_and_novel_panes.py",
+      "bytes": 13835,
+      "lines": 270,
+      "sha256": "103066bf9ebbb6d6c5f56534a8e3d68c0ca36a701623a1160c52db56ecaf103f"
+    },
+    {
+      "path": "workflows/asr_sensevoice_api.json",
+      "bytes": 485,
+      "lines": 28,
+      "sha256": "744166dcccb25416d6eb97df005d5a687726c449c5c171b635cbcf0648fef493"
+    },
+    {
+      "path": "workflows/fl2va_api.json",
+      "bytes": 3697,
+      "lines": 177,
+      "sha256": "78042c26ae7b8ab80a656095f8596ffdccdf481fba18211f05d7375651eca3f0"
+    },
+    {
+      "path": "workflows/img_edit_api.json",
+      "bytes": 1611,
+      "lines": 75,
+      "sha256": "25c2c5902718eeb5bbe5e9d0a0f12a7393bd05e6ecbeb19ef6bd2ea37f930b62"
+    },
+    {
+      "path": "workflows/img_upscale_2x_api.json",
+      "bytes": 502,
+      "lines": 28,
+      "sha256": "fe90a543d09b3df085d4e197047b958d7b61a35c85f1b03ba9a91776fa4560dc"
+    },
+    {
+      "path": "workflows/music_acestep_api.json",
+      "bytes": 1556,
+      "lines": 78,
+      "sha256": "daaa763f781ac78f646adf5e64db2ee556f9d48b78d0c0c2df7f9ae539d0c345"
+    },
+    {
+      "path": "workflows/r2v_api.json",
+      "bytes": 2322,
+      "lines": 115,
+      "sha256": "2f38cae6ae7e2736c54fcbce3e33ecfda43051dab60d2ca02b4bbb9c884c03f7"
+    },
+    {
+      "path": "workflows/r2v_fasth3_api.json",
+      "bytes": 2122,
+      "lines": 107,
+      "sha256": "01bd8da8649832977201e1377b2b1a963fb0e77b17c4662363bfc462482f186d"
+    },
+    {
+      "path": "workflows/r2v_fasth3_vsr_api.json",
+      "bytes": 2369,
+      "lines": 117,
+      "sha256": "0545c98a07bad277dd5438d30e1c29adebb6aa9245682d14431b926fea063dfd"
+    },
+    {
+      "path": "workflows/r2v_lms_1080p_api.json",
+      "bytes": 9628,
+      "lines": 526,
+      "sha256": "2c11dd58a6783dd2fdae0d85c0fa77f385f9f1dbcdbec511a0a4986862445a35"
+    },
+    {
+      "path": "workflows/t2i_api.json",
+      "bytes": 1589,
+      "lines": 75,
+      "sha256": "ac8303ffde65dffa2d97c33acec6f0f8e38fe48cf5bf6f696300e7e9b971ad46"
+    },
+    {
+      "path": "workflows/t2i_hq_realistic_api.json",
+      "bytes": 1616,
+      "lines": 75,
+      "sha256": "1e36971e4731f4d8ed5edf70a0a8c80d4b83fc35ddde130f4877ba38e46a7493"
+    },
+    {
+      "path": "workflows/tts_clone_api.json",
+      "bytes": 853,
+      "lines": 41,
+      "sha256": "294f504c33c26f1306c2e022f8e1acbfd7128ceafb17432bd7ee11668f5736b2"
+    },
+    {
+      "path": "workflows/tts_design_api.json",
+      "bytes": 717,
+      "lines": 33,
+      "sha256": "0d12d245a28a2834f6a27010e21d48750d791b4b069faf32804ab9dd1ce546fe"
+    },
+    {
+      "path": "workflows/vsr_upscale_api.json",
+      "bytes": 773,
+      "lines": 41,
+      "sha256": "32c847f6ab03b1c2fd4855e2ea197daf81e5e1deed1627c7cd291d4865131930"
+    },
+    {
+      "path": "一起创世吧~.cmd",
+      "bytes": 2155,
+      "lines": 42,
+      "sha256": "ea7918ed5c26839a15ff90ec3a9afcfd044063ebdd1bb4e5d39c2a8aa6ce9e5f"
+    },
+    {
+      "path": "一键初始化.bat",
+      "bytes": 552,
+      "lines": 19,
+      "sha256": "66d6a169047cfc99e6688cc01d08f8bb734f903857b5c49025bb4d75ac4ee9c9"
+    },
+    {
+      "path": "启动导演工作站_桌面窗口.cmd",
+      "bytes": 2139,
+      "lines": 42,
+      "sha256": "5e52ae52b003fb60dd20621ac5282a3fd38e03d9b5430c176275647bd8a06298"
+    }
+  ]
+}

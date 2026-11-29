@@ -1,0 +1,16 @@
+Required Notice: Copyright (c) 2026 a1628193992-collab (一起创世吧~ / Yiqi Chuangshi Studio, https://github.com/a1628193992-collab/yiqi-chuangshi-studio). Licensed under the PolyForm Noncommercial License 1.0.0 — 仅限个人学习与非商业用途，未经权利人书面许可严禁任何商业使用。
+
+# 第三方开源组件与外部工具合规声明 (NOTICE)
+
+本软件在运行期依赖或通过标准进程/网络接口调用以下开源组件：
+
+1. **Python 依赖库（通过 `pip` 安装，未修改源码）**
+   - `fastapi` — MIT License
+   - `uvicorn` — BSD-3-Clause License
+   - `requests` — Apache License 2.0
+
+2. **外部独立多媒体与推理服务（仅通过标准子进程 CLI 或本地 HTTP 接口解耦调用，本软件不修改、不静态链接亦不重新分发其引擎本体与模型权重）**
+   - `FFmpeg` / `FFprobe` — 通过操作系统子进程命令行调用
+   - `ComfyUI` — 通过本地 `HTTP /prompt` 与 `/view` 接口提交标准节点图 JSON 调用
+   - 硬字幕压制默认优先匹配本机已安装的免费可商用开源字体 `Noto Sans SC` / `Source Han Sans SC`（SIL Open Font License 1.1），支持通过 `SUBTITLE_FONT` 环境变量自定义
+   - 本地部署的图像、视频、语音与音乐生成模型权重均各自遵循其原始发布方的模型许可证条款。
